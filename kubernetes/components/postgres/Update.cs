@@ -1,5 +1,5 @@
 #!/usr/bin/dotnet run
-#:package YamlDotNet@18.1.0
+#:package YamlDotNet@18.1.1
 #:package gstocco.YamlDotNet.YamlPath@1.0.26
 #:package System.Collections.Immutable@10.0.14
 #:package Dumpify@0.7.0
