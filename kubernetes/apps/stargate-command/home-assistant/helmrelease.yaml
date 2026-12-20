@@ -70,7 +70,7 @@ spec:
           app:
             image:
               repository: ghcr.io/home-operations/home-assistant
-              tag: 2026.8.1@sha256:e1f54eb0306d7ded8b3cdee70c21178413cd175aa3e526452af0e086a39ecc51
+              tag: 2026.12.3@sha256:d91ed8a341c85eb2ba9a3df305ebb8d3e906664107a37642d5c987b4f8a126a5
               pullPolicy: IfNotPresent
             env:
               HASS_HTTP_TRUSTED_PROXY_1: "${CLUSTER_NETWORK}"
